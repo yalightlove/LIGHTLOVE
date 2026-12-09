@@ -127,3 +127,19 @@ h2 span {
   footer p { margin: 0; text-align: center; }
   .socials { justify-content: center; }
 }
+
+/* Анимация перехода */
+.page-transition {
+  position: fixed;
+  inset: 0;
+  background: #f078aa;
+  z-index: 9999;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.5s ease;
+}
+
+.page-transition.active {
+  opacity: 1;
+  pointer-events: all;
+}
