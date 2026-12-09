@@ -8,3 +8,45 @@ h2 span {
   display: inline-block;
   margin-top: 10px;
 }
+
+/* Дополнительная ручная адаптация для телефонов */
+@media (max-width: 520px) {
+  html, body { overflow-x: hidden; }
+  .site-header { padding: 13px 18px; min-height: 58px; }
+  .site-header .brand { font-size: 16px; white-space: nowrap; }
+  .header-cta { font-size: 10px; padding: 8px 9px; white-space: nowrap; }
+  .header-cta span { margin-left: 3px; }
+  .section-wrap { padding: 64px 20px; }
+  .hero { padding-top: 42px; gap: 34px; }
+  .hero h1 { font-size: clamp(52px, 17vw, 82px); margin: 18px 0; }
+  .lead { font-size: 15px; line-height: 1.55; }
+  .hero-actions { display: grid; gap: 17px; margin-top: 26px; }
+  .hero-actions .button { width: 100%; }
+  .text-link { font-size: 12px; }
+  .hero-art { min-height: 280px; margin: 0 -4px; }
+  .sun { width: 150px; height: 150px; }
+  .ring { width: 260px; height: 260px; }
+  .ring-two { width: 350px; height: 350px; }
+  .glove { font-size: 116px; }
+  .hero-sticker { right: 16px; bottom: 18px; font-size: 21px; }
+  .section-label { font-size: 10px; }
+  .about h2, .contact h2, .section-heading h2 { font-size: clamp(48px, 15vw, 72px); }
+  .about-text { font-size: 14px; line-height: 1.65; }
+  .values { grid-template-columns: 1fr; gap: 15px; margin-top: 38px; }
+  .values div { display: flex; align-items: center; }
+  .section-heading { margin: 22px 0 30px; }
+  .section-heading p { max-width: 260px; font-size: 12px; }
+  .gallery { grid-template-columns: 1fr 1fr; gap: 20px 10px; }
+  .gallery img { aspect-ratio: 1 / 1.22; }
+  figcaption { display: block; font-size: 9px; line-height: 1.35; }
+  figcaption span { display: block; margin-bottom: 4px; }
+  .contact-grid { gap: 30px; }
+  .contact-grid p { font-size: 14px; }
+  .contact-data { margin-top: 25px; }
+  .contact-data a { font-size: 23px; }
+  form { padding: 18px 16px; }
+  input, textarea { font-size: 16px; }
+  .button { min-height: 52px; padding: 15px 16px; }
+  footer { padding: 24px 20px; }
+  footer p { font-size: 10px; line-height: 1.5; }
+}
