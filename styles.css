@@ -49,4 +49,9 @@ h2 span {
   .button { min-height: 52px; padding: 15px 16px; }
   footer { padding: 24px 20px; }
   footer p { font-size: 10px; line-height: 1.5; }
+  .contact h2 { font-size: clamp(42px, 12vw, 56px); line-height: .9; max-width: 100%; overflow-wrap: break-word; }
+  .contact-grid > div, .contact-grid form { min-width: 0; max-width: 100%; }
+  .contact-grid form { width: 100%; overflow: hidden; }
+  .contact-grid input, .contact-grid textarea { max-width: 100%; }
+  footer .brand { max-width: 100%; white-space: normal; }
 }
