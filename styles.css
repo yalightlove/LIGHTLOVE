@@ -192,7 +192,7 @@ h1 em,h2 em{
   gap:9vw;
   margin-top:30px
 }
-.about h2,.contact h2{
+.about h2,.contacts h2{
   font-size:clamp(54px,7vw,100px)
 }
 .about-text{
@@ -611,22 +611,5 @@ footer .brand{
     min-width: 0;
     max-width: 100%;
     box-sizing: border-box;
-  }
-}
-
-/* Дополнительная защита для маленьких телефонов */
-@media (max-width: 380px) {
-
-  .contact h2 {
-    font-size: clamp(32px, 10vw, 40px);
-  }
-
-  .section-wrap {
-    padding-left: 20px;
-    padding-right: 20px;
-  }
-
-  .contact-grid form {
-    padding: 14px;
   }
 }
